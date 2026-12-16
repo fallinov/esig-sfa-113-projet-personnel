@@ -38,7 +38,7 @@
 - [ ] **Navigation cohérente** : Menu identique sur toutes les pages
 - [ ] **Formulaires accessibles** : `<label>` associés aux `<input>`, placeholders appropriés
 - [ ] **Messages d'erreur** : Clairs et positionnés près des champs concernés
-- [ ] **Design responsive** : Mobile first, breakpoints à 768px et 1024px minimum
+- [ ] **Design responsive** : Mobile first, au moins une media query, affichage correct sur smartphone, tablette et ordinateur
 - [ ] **Images adaptatives** : `srcset` ou CSS `object-fit` selon le contexte
 
 ## 5. Performance et qualité technique
